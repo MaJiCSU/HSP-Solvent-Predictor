@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Other people's files: papers and original downloads (sources are in the README)
+*.pdf
+literature/
+JoshuaSchrier_*
+Solvent List for calc.xlsx
+stevenabbottdata*.tsv
+hsp.txt
+data/bigsoldb/*
+!data/bigsoldb/SOURCE.txt
+
+# Files that include Steven Abbott's HSP values: keep them off GitHub
+hsp_model.joblib
+data/local/
+*.local.ipynb

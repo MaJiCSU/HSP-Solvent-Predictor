@@ -1,0 +1,142 @@
+name,smiles,A,B,source
+"1,1,1-trichloroethane",CC(Cl)(Cl)Cl,0.0,0.09,Minnesota Solvent Descriptor Database
+"1,1,2-trichloroethane",ClCC(Cl)Cl,0.13,0.13,Minnesota Solvent Descriptor Database
+"1,2,4-trimethylbenzene",Cc1ccc(C)c(C)c1,0.0,0.19,Minnesota Solvent Descriptor Database
+"1,2-dibromoethane",BrCCBr,0.1,0.17,Minnesota Solvent Descriptor Database
+"1,2-dichloroethane",ClCCCl,0.1,0.11,Minnesota Solvent Descriptor Database
+"1,2-ethanediol",OCCO,0.58,0.78,Minnesota Solvent Descriptor Database
+"1,4-dioxane",C1COCCO1,0.0,0.64,Minnesota Solvent Descriptor Database
+1-butanol,CCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-chloropropane,CCCCl,0.0,0.1,Minnesota Solvent Descriptor Database
+1-decanol,CCCCCCCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-heptanol,CCCCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-hexanol,CCCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-hexene,C=CCCCC,0.0,0.07,Minnesota Solvent Descriptor Database
+1-hexyne,C#CCCCC,0.12,0.1,Minnesota Solvent Descriptor Database
+1-nitropropane,CCC[N+](=O)[O-],0.0,0.31,Minnesota Solvent Descriptor Database
+1-nonanol,CCCCCCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-octanol,CCCCCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-pentanol,CCCCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+1-propanol,CCCO,0.37,0.48,Minnesota Solvent Descriptor Database
+"2,2,2-trifluoroethanol",OCC(F)(F)F,0.57,0.25,Minnesota Solvent Descriptor Database
+"2,2,4-trimethylpentane",CC(C)CC(C)(C)C,0.0,0.0,Minnesota Solvent Descriptor Database
+"2,6-dimethylpyridine",Cc1cccc(C)n1,0.0,0.63,Minnesota Solvent Descriptor Database
+2-butanol,CCC(C)O,0.33,0.56,Minnesota Solvent Descriptor Database
+2-heptanone,CCCCCC(C)=O,0.0,0.51,Minnesota Solvent Descriptor Database
+2-hexanone,CCCCC(C)=O,0.0,0.51,Minnesota Solvent Descriptor Database
+2-methoxyethanol,COCCO,0.3,0.84,Minnesota Solvent Descriptor Database
+2-methyl-1-propanol,CC(C)CO,0.37,0.48,Minnesota Solvent Descriptor Database
+2-methyl-2-propanol,CC(C)(C)O,0.31,0.6,Minnesota Solvent Descriptor Database
+2-methylpyridine,Cc1ccccn1,0.0,0.58,Minnesota Solvent Descriptor Database
+2-nitropropane,CC(C)[N+](=O)[O-],0.0,0.33,Minnesota Solvent Descriptor Database
+2-pentanone,CCCC(C)=O,0.0,0.51,Minnesota Solvent Descriptor Database
+2-propanol,CC(C)O,0.33,0.56,Minnesota Solvent Descriptor Database
+2-propen-1-ol,C=CCO,0.38,0.48,Minnesota Solvent Descriptor Database
+3-methylpyridine,Cc1cccnc1,0.0,0.54,Minnesota Solvent Descriptor Database
+3-pentanone,CCC(=O)CC,0.0,0.51,Minnesota Solvent Descriptor Database
+4-methyl-2-pentanone,CC(=O)CC(C)C,0.0,0.51,Minnesota Solvent Descriptor Database
+4-methylpyridine,Cc1ccncc1,0.0,0.54,Minnesota Solvent Descriptor Database
+acetic acid,CC(=O)O,0.61,0.44,Minnesota Solvent Descriptor Database
+acetone,CC(C)=O,0.04,0.49,Minnesota Solvent Descriptor Database
+acetonitrile,CC#N,0.07,0.32,Minnesota Solvent Descriptor Database
+acetophenone,CC(=O)c1ccccc1,0.0,0.48,Minnesota Solvent Descriptor Database
+aniline,Nc1ccccc1,0.26,0.41,Minnesota Solvent Descriptor Database
+anisole,COc1ccccc1,0.0,0.29,Minnesota Solvent Descriptor Database
+benzaldehyde,O=Cc1ccccc1,0.0,0.39,Minnesota Solvent Descriptor Database
+benzene,c1ccccc1,0.0,0.14,Minnesota Solvent Descriptor Database
+benzonitrile,N#Cc1ccccc1,0.0,0.33,Minnesota Solvent Descriptor Database
+benzylalcohol,OCc1ccccc1,0.33,0.56,Minnesota Solvent Descriptor Database
+bromobenzene,Brc1ccccc1,0.0,0.09,Minnesota Solvent Descriptor Database
+bromoform,BrC(Br)Br,0.15,0.06,Minnesota Solvent Descriptor Database
+butanal,CCCC=O,0.0,0.45,Minnesota Solvent Descriptor Database
+butanoic acid,CCCC(=O)O,0.6,0.45,Minnesota Solvent Descriptor Database
+butanone,CCC(C)=O,0.0,0.51,Minnesota Solvent Descriptor Database
+butanonitrile,CCCC#N,0.0,0.36,Minnesota Solvent Descriptor Database
+butylethanoate,CCCCOC(C)=O,0.0,0.45,Minnesota Solvent Descriptor Database
+butylamine,CCCCN,0.16,0.61,Minnesota Solvent Descriptor Database
+carbon disulfide,S=C=S,0.0,0.07,Minnesota Solvent Descriptor Database
+carbon tetrachloride,ClC(Cl)(Cl)Cl,0.0,0.0,Minnesota Solvent Descriptor Database
+chlorobenzene,Clc1ccccc1,0.0,0.07,Minnesota Solvent Descriptor Database
+chloroform,ClC(Cl)Cl,0.15,0.02,Minnesota Solvent Descriptor Database
+m-cresol,Cc1cccc(O)c1,0.57,0.34,Minnesota Solvent Descriptor Database
+o-cresol,Cc1ccccc1O,0.52,0.3,Minnesota Solvent Descriptor Database
+cyclohexane,C1CCCCC1,0.0,0.0,Minnesota Solvent Descriptor Database
+cyclohexanone,O=C1CCCCC1,0.0,0.56,Minnesota Solvent Descriptor Database
+cyclopentane,C1CCCC1,0.0,0.0,Minnesota Solvent Descriptor Database
+cyclopentanol,OC1CCCC1,0.32,0.56,Minnesota Solvent Descriptor Database
+cyclopentanone,O=C1CCCC1,0.0,0.52,Minnesota Solvent Descriptor Database
+n-decane,CCCCCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+dibromomethane,BrCBr,0.1,0.1,Minnesota Solvent Descriptor Database
+butylether,CCCCOCCCC,0.0,0.45,Minnesota Solvent Descriptor Database
+o-dichlorobenzene,Clc1ccccc1Cl,0.0,0.04,Minnesota Solvent Descriptor Database
+dichloromethane,ClCCl,0.1,0.05,Minnesota Solvent Descriptor Database
+diethylether,CCOCC,0.0,0.41,Minnesota Solvent Descriptor Database
+diethylsulfide,CCSCC,0.0,0.32,Minnesota Solvent Descriptor Database
+diethylamine,CCNCC,0.08,0.69,Minnesota Solvent Descriptor Database
+diisopropyl ether,CC(C)OC(C)C,0.0,0.41,Minnesota Solvent Descriptor Database
+dimethyldisulfide,CSSC,0.0,0.28,Minnesota Solvent Descriptor Database
+"N,N-dimethylacetamide",CC(=O)N(C)C,0.0,0.78,Minnesota Solvent Descriptor Database
+"N,N-dimethylformamide",CN(C)C=O,0.0,0.74,Minnesota Solvent Descriptor Database
+dimethylsulfoxide,CS(C)=O,0.0,0.88,Minnesota Solvent Descriptor Database
+diphenylether,c1ccc(Oc2ccccc2)cc1,0.0,0.2,Minnesota Solvent Descriptor Database
+dipropylamine,CCCNCCC,0.08,0.69,Minnesota Solvent Descriptor Database
+n-dodecane,CCCCCCCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+ethanethiol,CCS,0.0,0.24,Minnesota Solvent Descriptor Database
+ethanol,CCO,0.37,0.48,Minnesota Solvent Descriptor Database
+ethylethanoate,CCOC(C)=O,0.0,0.45,Minnesota Solvent Descriptor Database
+ethylmethanoate,CCOC=O,0.0,0.38,Minnesota Solvent Descriptor Database
+ethylbenzene,CCc1ccccc1,0.0,0.15,Minnesota Solvent Descriptor Database
+fluorobenzene,Fc1ccccc1,0.0,0.1,Minnesota Solvent Descriptor Database
+formamide,NC=O,0.62,0.6,Minnesota Solvent Descriptor Database
+formicacid,O=CO,0.75,0.38,Minnesota Solvent Descriptor Database
+n-heptane,CCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+n-hexadecane,CCCCCCCCCCCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+n-hexane,CCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+iodobenzene,Ic1ccccc1,0.0,0.12,Minnesota Solvent Descriptor Database
+isopropylbenzene,CC(C)c1ccccc1,0.0,0.16,Minnesota Solvent Descriptor Database
+p-isopropyltoluene,Cc1ccc(C(C)C)cc1,0.0,0.19,Minnesota Solvent Descriptor Database
+mesitylene,Cc1cc(C)cc(C)c1,0.0,0.19,Minnesota Solvent Descriptor Database
+methanol,CO,0.43,0.47,Minnesota Solvent Descriptor Database
+methylbenzoate,COC(=O)c1ccccc1,0.0,0.46,Minnesota Solvent Descriptor Database
+methylethanoate,COC(C)=O,0.0,0.45,Minnesota Solvent Descriptor Database
+methylmethanoate,COC=O,0.0,0.38,Minnesota Solvent Descriptor Database
+methylpropanoate,CCC(=O)OC,0.0,0.45,Minnesota Solvent Descriptor Database
+N-methylaniline,CNc1ccccc1,0.17,0.43,Minnesota Solvent Descriptor Database
+methylcyclohexane,CC1CCCCC1,0.0,0.0,Minnesota Solvent Descriptor Database
+N-methylformamide(E/Zmixture),CNC=O,0.4,0.55,Minnesota Solvent Descriptor Database
+nitrobenzene,O=[N+]([O-])c1ccccc1,0.0,0.28,Minnesota Solvent Descriptor Database
+nitroethane,CC[N+](=O)[O-],0.02,0.33,Minnesota Solvent Descriptor Database
+nitromethane,C[N+](=O)[O-],0.06,0.31,Minnesota Solvent Descriptor Database
+n-nonane,CCCCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+n-octane,CCCCCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+n-pentane,CCCCC,0.0,0.0,Minnesota Solvent Descriptor Database
+pentyl ethanoate,CCCCCOC(C)=O,0.0,0.45,Minnesota Solvent Descriptor Database
+propanal,CCC=O,0.0,0.45,Minnesota Solvent Descriptor Database
+propanoic acid,CCC(=O)O,0.6,0.45,Minnesota Solvent Descriptor Database
+propanonitrile,CCC#N,0.02,0.36,Minnesota Solvent Descriptor Database
+propyl ethanoate,CCCOC(C)=O,0.0,0.45,Minnesota Solvent Descriptor Database
+propylamine,CCCN,0.16,0.61,Minnesota Solvent Descriptor Database
+pyridine,c1ccncc1,0.0,0.52,Minnesota Solvent Descriptor Database
+tetrachloroethene,ClC(Cl)=C(Cl)Cl,0.0,0.0,Minnesota Solvent Descriptor Database
+tetrahydrofuran,C1CCOC1,0.0,0.48,Minnesota Solvent Descriptor Database
+"tetrahydrothiophene-S,S-dioxide",O=S1(=O)CCCC1,0.0,0.88,Minnesota Solvent Descriptor Database
+tetralin,c1ccc2c(c1)CCCC2,0.0,0.19,Minnesota Solvent Descriptor Database
+thiophene,c1ccsc1,0.0,0.15,Minnesota Solvent Descriptor Database
+toluene,Cc1ccccc1,0.0,0.14,Minnesota Solvent Descriptor Database
+tributylphosphate,CCCCOP(=O)(OCCCC)OCCCC,0.0,1.21,Minnesota Solvent Descriptor Database
+trichloroethene,ClC=C(Cl)Cl,0.08,0.03,Minnesota Solvent Descriptor Database
+triethylamine,CCN(CC)CC,0.0,0.79,Minnesota Solvent Descriptor Database
+m-xylene,Cc1cccc(C)c1,0.0,0.16,Minnesota Solvent Descriptor Database
+o-xylene,Cc1ccccc1C,0.0,0.16,Minnesota Solvent Descriptor Database
+p-xylene,Cc1ccc(C)cc1,0.0,0.16,Minnesota Solvent Descriptor Database
+isobutyl acetate,CC(=O)OCC(C)C,0,0.47,"Acree & Abraham, Liquids 2024 (doi 10.3390/liquids4030026)"
+isopropyl acetate,CC(=O)OC(C)C,0,0.47,"recalled, not checked"
+N-methylpyrrolidone,CN1CCCC1=O,0,0.79,"recalled, not checked"
+MTBE,COC(C)(C)C,0,0.55,"recalled, not checked"
+isoamyl alcohol,CC(C)CCO,0.37,0.48,"recalled, not checked"
+propylene glycol,CC(O)CO,0.58,0.8,"recalled, not checked"
+2-ethoxyethanol,CCOCCO,0.3,0.83,"recalled, not checked"
+2-propoxyethanol,CCCOCCO,0.3,0.83,"recalled, not checked"
+2-butoxyethanol,CCCCOCCO,0.3,0.83,"recalled, not checked"
+transcutol,CCOCCOCCO,0.3,1.06,"recalled, not checked"
+dimethyl carbonate,COC(=O)OC,0,0.55,"recalled, not checked"

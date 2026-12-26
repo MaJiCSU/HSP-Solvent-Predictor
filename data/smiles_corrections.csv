@@ -1,0 +1,53 @@
+name,smiles,reason
+2-Ethylhexyl Amine,CCCCC(CC)CN,from the name: the CAS belongs to a different compound
+4-Fluoropropiophenone,CCC(=O)c1ccc(F)cc1,from the name: the CAS belongs to a different compound
+Di-(2-Ethyl Hexyl) Sebacate,CCCCC(CC)COC(=O)CCCCCCCCC(=O)OCC(CC)CCCC,database returned the straight-chain isomer
+1-Butenyl Methyl Ether,CCC=COC,from the name: the CAS belongs to a different compound
+1-Ethyl Vinyl Ethyl Ether,CCOC(=C)CC,from the name: the CAS belongs to a different compound
+2-Butenyl Methyl Ether (Cis),C/C=C\COC,from the name: the CAS belongs to a different compound
+Ethoxyethyl Propionate,CCOCCOC(=O)CC,database lists it as the acid and alcohol separately
+"5,6-Indolequinone-2-Carboxylic Acid",O=C1C=C2C=C(C(=O)O)NC2=CC1=O,drawn from the name: no database entry
+"5,6-Indolequinone",O=C1C=C2C=CNC2=CC1=O,drawn from the name: no database entry
+Glycerol Diacetate,CC(=O)OCC(CO)OC(C)=O,drawn from the name: no database entry
+3-Butoxybutanol,CCCCOC(C)CCO,drawn from the name: no database entry
+Butyl-6-Methyl-3-Cyclohexene Carboxylate,CCCCOC(=O)C1CC=CCC1C,drawn from the name: no database entry
+"Cyclohexane-1,2-Dicarboxylic Acid Di-Isononyl Ether",CC(C)CCCCCCOC(=O)C1CCCCC1C(=O)OCCCCCCC(C)C,"commercial product, main isomer (it is an ester)"
+Vinyl Butyl Carbitol,C=COCCOCCOCCCC,drawn from the name: no database entry
+Vinyl S-Butyl Mercapto Ethyl Ether,C=COCCSCCCC,drawn from the name: no database entry
+Vinyl S-Ethyl Mercapto Ethyl Ether,C=COCCSCC,drawn from the name: no database entry
+1-Chloro Vinyl Ethyl Ether,C=C(Cl)OCC,drawn from the name: no database entry
+"4-Iodo-1,2-Butadiene",C=C=CCI,drawn from the name: no database entry
+Butyl Isopropenyl Ether,CCCCOC(C)=C,drawn from the name: no database entry
+Ethynyl Propyl Ether,C#COCCC,drawn from the name: no database entry
+Glycerol Carbonate Ethyl Ether,CCOCC1COC(=O)O1,drawn from the name: no database entry
+Triethylene Glycol Monooleyl Ether,CCCCCCCC/C=C\CCCCCCCCOCCOCCOCCO,drawn from the name: no database entry
+Di-Isoheptyl Phthalate,CC(C)CCCCOC(=O)c1ccccc1C(=O)OCCCCC(C)C,"commercial product, main isomer"
+Tricresyl Phosphate,Cc1ccc(OP(=O)(Oc2ccc(C)cc2)Oc2ccc(C)cc2)cc1,"commercial product, main isomer (para)"
+Dipropylene Glycol,CC(O)COCC(C)O,"commercial product, main isomer"
+Dipropylene Glycol Methyl Ether,COCC(C)OCC(C)O,"commercial product, main isomer"
+Dipropylene Glycol Monomethyl Ether Acetate,COCC(C)OCC(C)OC(C)=O,CAS structure is right: the name search picked another compound
+Anisaldehyde (2-Methoxy Benzaldehyde),COc1ccccc1C=O,CAS structure is right: the name search picked another compound
+Anisidine (2-Methoxyaniline),COc1ccccc1N,CAS structure is right: the name search picked another compound
+Butoxy Ethoxy Propanol,CCCCOCCOC(C)CO,CAS structure is right: the name search picked another compound
+Cyanamid (Carbamonitrile),N#CN,CAS structure is right: the name search picked another compound
+Di-Isobutyl Sulfoxide,CC(C)CS(=O)CC(C)C,CAS structure is right: the name search picked another compound
+Dichloroethylene (Trans),Cl/C=C/Cl,CAS structure is right: the name search picked another compound
+Dihydrogen Disulfide,SS,CAS structure is right: the name search picked another compound
+Ethyl Amyl Ketone,CCCCCC(=O)CC,CAS structure is right: the name search picked another compound
+Ethyl Carbylamine,CC[N+]#[C-],CAS structure is right: the name search picked another compound
+"Hexane 1,6 Diol",OCCCCCCO,CAS structure is right: the name search picked another compound
+Nonyl Phenol,CCCCCCCCCc1ccc(O)cc1,CAS structure is right: the name search picked another compound
+Propylene Chlorohydrin,CC(O)CCl,CAS structure is right: the name search picked another compound
+Propylene Glycol Monoethyl Ether Acetate,CCOCC(C)OC(C)=O,CAS structure is right: the name search picked another compound
+Propylene Glycol Monoisopropyl Ether,CC(C)OCC(C)O,CAS structure is right: the name search picked another compound
+Propylene Glycol Monopropyl Ether,CCCOCC(C)O,CAS structure is right: the name search picked another compound
+Trimethylbenzene,Cc1ccc(C)c(C)c1,CAS structure is right: the name search picked another compound
+Vinyl Ethyl Carbitol,C=COCCOCCOCC,CAS structure is right: the name search picked another compound
+γ-Butyrolactone (GBL),O=C1CCCO1,CAS structure is right: the name search picked another compound
+Norephedrin,,unclear: name and CAS are different compounds (CAS is ephedrine)
+Benzisoxazole,,"unclear: name and CAS are different compounds (1,2- or 2,1- isomer; values are also identical to benzoxazole)"
+Carbonyl Cyanide,,unclear: name and CAS are different compounds
+HCFC 253eb,,unclear: name and CAS are different compounds
+Pentafluorobenzophenone,,unclear: name and CAS are different compounds (CAS is pentafluoroacetophenone)
+"N,N-Dichloroethyl Amine",,unclear: name and CAS are different compounds
+1-Ethoxy Ethoxy-2-Propanol,,unclear: name and CAS are different compounds

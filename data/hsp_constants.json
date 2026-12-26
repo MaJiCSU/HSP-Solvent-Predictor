@@ -1,0 +1,142 @@
+{
+ "note": "Fitted to 598 compounds in data/hsp_dataset.csv by python -m hsp.train; accuracy is on held-out molecule families",
+ "constants": {
+  "dD": {
+   "base": {
+    "value": 131.48,
+    "sd": 7.5071,
+    "unit": "MPa",
+    "meaning": "cohesion not described by London's formula (empirical)"
+   },
+   "london": {
+    "value": 1963.3,
+    "sd": 117.29,
+    "unit": "MPa",
+    "meaning": "dispersion: strength per (polarisability density)^2"
+   },
+   "rings": {
+    "value": 26.614,
+    "sd": 4.9982,
+    "unit": "MPa per ring in 100 cm3",
+    "meaning": "closer packing of rings (empirical)"
+   }
+  },
+  "dP": {
+   "dipole": {
+    "value": 1.2543,
+    "sd": 0.067993,
+    "unit": "none",
+    "meaning": "dipole-dipole, 1 = one aligned pair"
+   },
+   "quadrupole": {
+    "value": 1.1926,
+    "sd": 0.12837,
+    "unit": "none",
+    "meaning": "quadrupole-quadrupole"
+   }
+  },
+  "dH": {
+   "OH": {
+    "value": 15.456,
+    "sd": 0.65839,
+    "unit": "kJ/mol",
+    "meaning": "alcohol and phenol O-H"
+   },
+   "acid_OH": {
+    "value": 5.8773,
+    "sd": 0.37766,
+    "unit": "kJ/mol",
+    "meaning": "carboxylic acid O-H (partly used up inside dimers)"
+   },
+   "amide_NH": {
+    "value": 7.5398,
+    "sd": 2.1202,
+    "unit": "kJ/mol",
+    "meaning": "amide, pyrrole-type and other N-H or O-H"
+   },
+   "amine_NH": {
+    "value": 4.5717,
+    "sd": 0.6465,
+    "unit": "kJ/mol",
+    "meaning": "amine N-H"
+   },
+   "SH": {
+    "value": 2.7481,
+    "sd": 0.19358,
+    "unit": "kJ/mol",
+    "meaning": "thiol S-H"
+   },
+   "acceptor": {
+    "value": 2.2398,
+    "sd": 0.085646,
+    "unit": "kJ/mol",
+    "meaning": "each N or O acceptor (weak C-H...N/O contacts); a nitro group is one"
+   },
+   "aromatic": {
+    "value": 0.20186,
+    "sd": 0.038304,
+    "unit": "kJ/mol",
+    "meaning": "each aromatic atom (weak C-H...pi contacts)"
+   },
+   "halogen": {
+    "value": 0.54826,
+    "sd": 0.12778,
+    "unit": "kJ/mol",
+    "meaning": "each Cl, Br or I (very weak acceptor)"
+   }
+  }
+ },
+ "typical_error": {
+  "dD": 0.91473,
+  "dP": 1.9635,
+  "dH": 2.1432
+ },
+ "accuracy": {
+  "dD": {
+   "R2": 0.7,
+   "mean_error": 0.59
+  },
+  "dP": {
+   "R2": 0.73,
+   "mean_error": 1.3
+  },
+  "dH": {
+   "R2": 0.77,
+   "mean_error": 1.36
+  }
+ },
+ "volume": {
+  "base": 15.439,
+  "n_H": 2.6577,
+  "n_B": 0.0,
+  "n_C": 3.7373,
+  "n_N": 2.5621,
+  "n_O": 1.4015,
+  "n_F": 5.3003,
+  "n_Si": 11.496,
+  "n_P": -3.8814,
+  "n_S": 6.1931,
+  "n_Cl": 7.7198,
+  "n_Br": 8.5378,
+  "n_I": 8.7172,
+  "vdw_volume": 0.45383,
+  "rings": -5.5942,
+  "aromatic": 0.45168,
+  "branch": 0.96697,
+  "hbd": -5.6433
+ },
+ "largest_volume": 382.0,
+ "elements": [
+  "Br",
+  "C",
+  "Cl",
+  "F",
+  "H",
+  "I",
+  "N",
+  "O",
+  "P",
+  "S",
+  "Si"
+ ]
+}

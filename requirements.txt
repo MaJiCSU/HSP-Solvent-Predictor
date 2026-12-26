@@ -1,0 +1,11 @@
+rdkit
+numpy
+pandas
+scikit-learn
+joblib
+# only to rebuild the dataset from the spreadsheet:
+openpyxl
+# only for the tests:
+pytest
+# only for scripts/compare_xtb.py:
+tblite
